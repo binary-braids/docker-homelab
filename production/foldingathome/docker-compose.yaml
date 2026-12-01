@@ -10,7 +10,7 @@ volumes:
 
 services:
   foldingathome:
-    image: lscr.io/linuxserver/foldingathome:8.5.6@sha256:6d16e2e1460e43e84d3e48ba956aee4aa826435233ad3e8c6c3526f3e6f20bd8
+    image: lscr.io/linuxserver/foldingathome:8.5.6@sha256:c75374c2f164549a7f6e68e9ec185438935c697ed097718187dd75e9fde6e7fa
     container_name: folding-at-home
     restart: unless-stopped
     networks:
