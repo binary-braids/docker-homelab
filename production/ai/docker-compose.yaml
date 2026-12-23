@@ -90,7 +90,7 @@ services:
       - "traefik.docker.network=proxy"  
   
   invoke-ai:
-    image: ghcr.io/invoke-ai/invokeai:v6.14.4-cuda@sha256:315cd39086446fa81d0b2ca75615ec4407ca1ba5d1f737d825c57646608b0495
+    image: ghcr.io/invoke-ai/invokeai:v7.0.1-cuda@sha256:ac03022a5e72a8d0d8ac642d3bde7b59dd2829305c29f6fa42456c91e71baef4
     container_name: invoke-ai
     runtime: nvidia
     deploy:
